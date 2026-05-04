@@ -1,0 +1,38 @@
+export const BLOG_POSTS = [
+  {
+    id: '1',
+    title: 'The Future of Web Development',
+    excerpt: 'Exploring the transition into the modern era of edge computing, highly reactive frameworks, and AI augmentation in 2026.',
+    coverImage: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800',
+    date: 'April 10, 2026',
+    readTime: '5 min read',
+    category: 'Technology',
+    content: 'The web is rapidly evolving. We are shifting from monolithic architectures to globally distributed edge networks. Technologies like solid.js, Svelte, and React Server Components are continuously blurring the line between client and server architectures. Furthermore, AI agents are fundamentally shifting how developers write code.\n\nIn this new paradigm, understanding the fundamentals of routing, DOM manipulation, and state management is more critical than ever. We must embrace these tools not to replace our understanding, but to augment our creative output.',
+    author: 'Elena Rostova',
+    authorAvatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150',
+  },
+  {
+    id: '2',
+    title: 'Mastering Styled-Components',
+    excerpt: 'A deep dive into CSS-in-JS, theme providers, and managing complex design systems inside React applications dynamically.',
+    coverImage: 'https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?auto=format&fit=crop&q=80&w=800',
+    date: 'March 28, 2026',
+    readTime: '8 min read',
+    category: 'Engineering',
+    content: 'Styled-Components has revolutionized how we think about CSS. By tightly coupling styles to components, we eliminate dead code and prevent specificity wars out of the box. \n\nOne of the most powerful features is dynamic prop-driven styling. Instead of toggling classes, we can simply pass `isPrimary` or `variant="glass"` directly to our styled tags to compute styles at runtime automatically.',
+    author: 'Marcus Johnson',
+    authorAvatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150',
+  },
+  {
+    id: '3',
+    title: 'Designing for the Dark Web',
+    excerpt: 'UI/UX principles for crafting breathtaking dark mode interfaces utilizing glassmorphism and subtle neon accents.',
+    coverImage: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=800',
+    date: 'Feb 14, 2026',
+    readTime: '6 min read',
+    category: 'Design',
+    content: 'Dark mode is not simply "inverting the colors". When designing a dark mode interface, the use of true black (#000000) should be sparse. Instead, opt for deep grays, rich navys, and sleek slate shades like #0B1120. \n\nShadows are less effective on dark backgrounds; instead, use borders or subtle glowing gradients to establish hierarchy and depth. The "glassmorphism" aesthetic particularly shines here by drawing background tones through semi-transparent cards.',
+    author: 'Chloe Vance',
+    authorAvatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150',
+  }
+];
